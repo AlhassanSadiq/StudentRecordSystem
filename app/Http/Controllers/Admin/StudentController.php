@@ -30,6 +30,7 @@ class StudentController extends Controller
             'registration_number' => 'required|string|max:255|unique:students',
             'department' => 'required|string|max:255',
             'level' => 'required|string|max:255',
+            'guardian_name' => 'required|string|max:255',
             'guardian_email' => 'required|string|email|max:255',
             'password' => 'required|string|min:8|confirmed',
         ]);
@@ -47,6 +48,7 @@ class StudentController extends Controller
             'registration_number' => $validated['registration_number'],
             'department' => $validated['department'],
             'level' => $validated['level'],
+            'guardian_name' => $validated['guardian_name'],
             'guardian_email' => $validated['guardian_email'],
         ]);
 
@@ -71,6 +73,7 @@ class StudentController extends Controller
             'registration_number' => ['required', 'string', 'max:255', Rule::unique('students')->ignore($student->id)],
             'department' => 'required|string|max:255',
             'level' => 'required|string|max:255',
+            'guardian_name' => 'required|string|max:255',
             'guardian_email' => 'required|string|email|max:255',
         ]);
 
@@ -89,6 +92,7 @@ class StudentController extends Controller
             'registration_number' => $validated['registration_number'],
             'department' => $validated['department'],
             'level' => $validated['level'],
+            'guardian_name' => $validated['guardian_name'],
             'guardian_email' => $validated['guardian_email'],
         ]);
 

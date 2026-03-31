@@ -43,6 +43,10 @@
                         <span>{{ $student->user->email }}</span>
                     </li>
                     <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span><strong>Guardian Name</strong></span>
+                        <span>{{ $student->guardian_name }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
                         <span><strong>Guardian Email</strong></span>
                         <span>{{ $student->guardian_email }}</span>
                     </li>
